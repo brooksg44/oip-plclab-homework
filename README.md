@@ -68,3 +68,8 @@ outputs the scene needs, and its setup. The same page is inside the `.oip` file 
   actuated, as in PLC-Lab.
 - **The loose piece on the floor** in the Cutter Machine and Drill Machine scenes is there on purpose.
   Leave it in place; see those assignment pages.
+
+## License
+
+MIT; see [LICENSE](LICENSE). The scenes include copies of Open Industry Project's built-in parts,
+which are © Automation Standard LLC and Contributors, also under the MIT License.
