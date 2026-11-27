@@ -72,4 +72,5 @@ outputs the scene needs, and its setup. The same page is inside the `.oip` file 
 ## License
 
 MIT; see [LICENSE](LICENSE). The scenes include copies of Open Industry Project's built-in parts,
-which are © Automation Standard LLC and Contributors, also under the MIT License.
+which are © Automation Standard LLC and Contributors, also under the MIT License; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
